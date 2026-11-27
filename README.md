@@ -37,7 +37,7 @@ rules.
 | About | Introduction and profile, with a typed tagline — the page opens here |
 | Skills | 38 tools and languages, shown as an animated logo marquee plus a categorized tile grid. The AI categories are split in two: tools used to build and train models, and assistants used in day-to-day work |
 | Projects | 8 code projects in a horizontal, swipeable carousel — a dormitory-management SaaS, three Airflow data pipelines (Thai cost of living, Bitkub crypto, multi-source football), an IoT alcohol-detection device, a computer-repair web app, a restaurant queue-booking app, and this site. Each card carries a screenshot of the running app (the Flutter one shows a logo tile instead), the stack as logo chips, and links to the live site and the GitHub repo |
-| Workshop | 4 documents — three system-analysis reports (74–91 pages each) and a presentation deck. Each card opens a dialog with the brief, what was done, what was learned, and the deliverables it contains |
+| Documents | 5 documents — a 205-page final-year report for a construction firm's cost-estimation system, three system-analysis reports (74–91 pages each) and a presentation deck. Each card opens a dialog with the brief, what was done, what was learned, and the deliverables it contains |
 | Activities | 3 site visits and workshops — INET's data centre, Zahira Farm, and an AI/cybersecurity workshop. Deliberately quieter cards than the project ones, so coursework and code don't read as the same thing |
 | Education | Academic background |
 | Certificates | 6 HackerRank skill certificates |

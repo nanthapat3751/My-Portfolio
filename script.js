@@ -92,7 +92,7 @@ function setActiveLink() {
     const height = sec.offsetHeight;
     const id     = sec.getAttribute('id');
     if (scrollY >= top && scrollY < top + height) {
-      // บาง section ไม่มีลิงก์ในเมนู (เช่น Workshop) ถ้าล้างไฮไลต์ทิ้งก่อน
+      // บาง section ไม่มีลิงก์ในเมนู (เช่น Documents) ถ้าล้างไฮไลต์ทิ้งก่อน
       // เมนูจะว่างเปล่าตอนเลื่อนผ่าน จึงเช็กว่ามีลิงก์จริงก่อนค่อยสลับ
       const link = document.querySelector(`.nav-links a[href="#${id}"]`);
       if (link) {
@@ -437,7 +437,7 @@ document.querySelectorAll('.proj-card').forEach(card => {
   });
 })();
 
-/* ── Workshop: กล่องรายละเอียดเอกสาร ──
+/* ── Documents: กล่องรายละเอียดเอกสาร ──
    ใช้ <dialog> ของเบราว์เซอร์ จึงไม่ต้องเขียน focus trap / ปุ่ม Esc / ฉากหลังเอง
    เบราว์เซอร์เก่าที่ไม่มี showModal จะไม่ผูกปุ่มให้เลย ปุ่มจะเฉย ๆ แทนที่จะพังทั้งหน้า */
 const docModals = document.querySelectorAll('.doc-modal');
